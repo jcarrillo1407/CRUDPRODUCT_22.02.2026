@@ -1,0 +1,8 @@
+Django                  # Útil para el desarrollo web con Python
+djangorestframework     # Útil para construir APIs RESTful con Django
+python-dotenv           # Útil para cargar variables de entorno desde un archivo .env
+requests                # Útil para hacer solicitudes HTTP en Python
+
+# Puedes agregar más dependencias según las necesidades de tu proyecto
+
+
